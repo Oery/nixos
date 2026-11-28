@@ -10,6 +10,7 @@
     den.aspects.audio
     den.aspects.fonts
     den.aspects.gnome-services
+    den.aspects.network-shares
     den.aspects.neovim
     den.aspects.system-services
     den.aspects.power
