@@ -15,6 +15,7 @@
 #   Prowlarr         9696                            arr-stack.nix (openFirewall)
 #   Bazarr           6767                            arr-stack.nix (openFirewall)
 #   Transmission     9091 (VPN namespace)            arr-stack.nix (openFirewall)
+#   SMB              445 (LAN iface), wsdd, mDNS      file-share.nix
 #   SSH              22                              hosts/fate
 { lib, ... }:
 {

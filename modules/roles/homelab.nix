@@ -5,6 +5,7 @@
     den.aspects.homelab-network
     den.aspects.homelab-secrets
     den.aspects.homelab-backup
+    den.aspects.file-share
     den.aspects.media-server
     den.aspects.arr-stack
     den.aspects.dawarich
