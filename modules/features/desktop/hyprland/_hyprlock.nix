@@ -3,6 +3,9 @@
   programs.hyprlock = {
     enable = true;
     settings = {
+      auth = {
+        "fingerprint:enabled" = true;
+      };
       background = {
         path = "/home/oery/Pictures/Wallpapers/wallhaven-4lo1g2.jpg";
       };

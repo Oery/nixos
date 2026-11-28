@@ -53,21 +53,6 @@
         # Ambient-light keyboard backlight daemon; disabled (races the ALS at boot).
         aurora.kbdLight.enable = false;
 
-        # Aurora's SEP/Touch ID stack has no enable option and fails here
-        # ("the enclave has no Touch ID keybag"), so turn its units off.
-        systemd.timers.aurora-sep.enable = false;
-        systemd.services = {
-          aurora-sep.enable = false;
-          aurora-sep-ready.enable = false;
-          aurora-touchid-setup.enable = false;
-          aurora-touchid-boot.enable = false;
-        };
-        services.fprintd.enable = lib.mkForce false;
-        security.pam.services = {
-          sudo.fprintAuth = lib.mkForce false;
-          polkit-1.fprintAuth = lib.mkForce false;
-        };
-
         # System is built from Aurora's nixpkgs (see flake/hosts.nix); keep the registry in sync.
         nix.registry.nixpkgs.flake = lib.mkForce inputs.aurora.inputs.nixpkgs;
 
