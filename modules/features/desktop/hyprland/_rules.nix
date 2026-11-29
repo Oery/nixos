@@ -330,6 +330,14 @@ _: {
         };
       }
       {
+        # Shade scrolls the touchpad 1:1, unlike the apps the global 0.2 suits.
+        name = "shade-touchpad-scroll";
+        scroll_touchpad = 1.0;
+        match = {
+          class = "^(shade-desktop)$";
+        };
+      }
+      {
         name = "tiled-no-shadow";
         no_shadow = true;
         match = {
