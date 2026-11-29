@@ -30,6 +30,7 @@
         home.packages = with pkgs; [
           inputs.zen-browser.packages.${system}.default
           inputs.helium-browser.packages.${system}.default
+          (callPackage ./_pkgs/ladybird.nix { })
 
           nautilus
           pavucontrol
