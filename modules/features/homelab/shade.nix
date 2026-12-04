@@ -26,7 +26,6 @@
           {
             imports = [ inputs.shade.homeModules.default ];
             home.packages = [
-              mcpServers.mcp-42
               mcpServers.mcp-nightbot
               mcpServers.mcp-obsidian
               mcpYoutube
@@ -54,7 +53,6 @@
                   "now"
                   "notify"
                   "schedules"
-                  "fortytwo"
                   "nightbot"
                   "youtube"
                   "shell"
@@ -73,15 +71,6 @@
                 };
 
                 mcp = {
-                  fortytwo = {
-                    command = [ "${mcpServers.mcp-42}/bin/mcp-42" ];
-                    env = [
-                      "FT_CLIENT_ID"
-                      "FT_CLIENT_SECRET"
-                    ];
-                    description = "Read the owner's 42 intranet profile, projects, evaluations, events, and campus locations.";
-                  };
-
                   nightbot = {
                     command = [ "${mcpServers.mcp-nightbot}/bin/mcp-nightbot" ];
                     env = [
