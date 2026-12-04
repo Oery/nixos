@@ -39,9 +39,9 @@ in
       # nixpkgs' Samba is built without avahi, so announce it with a static
       # service, and publish Fate's address so fate.local resolves.
       avahi = {
-        publish = {
-          enable = true;
-          addresses = true;
+        settings.publish = {
+          disable-publishing = false;
+          publish-addresses = true;
         };
         extraServiceFiles.smb = ''
           <?xml version="1.0" standalone='no'?>
